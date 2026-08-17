@@ -1,0 +1,6 @@
+split,columna,regla_violada,casos,valores_encontrados
+train,Age,un cliente bancario tiene entre 18 y 100 años,6,"-3, 5, 7, 11, 103, 120"
+train,Complaints Last Year,"quejas negativas, o más de 50 en un año",6,"-3, 99, 100, 150, 200, 500"
+train,Loan Repayment Rate,es una proporción: debe estar entre 0 y 1,5,"-0.4, 1.4, 1.8, 2, 3"
+train,Transaction Volume Last 90d,"volumen negativo, o cifras centinela tipo 9999999",4,"-100, -50, 5e+06, 1e+07"
+validation,Loan Repayment Rate,es una proporción: debe estar entre 0 y 1,2,"-1, -0.2"

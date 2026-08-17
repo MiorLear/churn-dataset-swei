@@ -1,0 +1,7 @@
+split,CustomerID,fecha_apertura,antiguedad_declarada,antiguedad_real
+train,CUST01587,2022-02-16,1000.0,34.5
+train,CUST02324,2022-08-08,999.0,28.8
+train,CUST03793,2023-12-14,1.0,12.6
+train,CUST03801,2024-01-25,-5.0,11.2
+train,CUST09559,2024-04-15,240.0,8.6
+validation,CUST00317,2024-02-28,300.0,10.1
